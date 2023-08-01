@@ -41,3 +41,6 @@ Kolejne ciekawe strony : https://bubble.io/
 Jira alternative https://app.plane.so/my-testing-workspace
 
 Automatyzacja Plugin Selenium
+
+Szkolenie o testowaniu automatycznym z wykorzystywaniem AI
+https://www.youtube.com/watch?v=MawA9i3euo4
